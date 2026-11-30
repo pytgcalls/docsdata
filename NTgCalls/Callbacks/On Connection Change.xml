@@ -119,7 +119,7 @@ app.on_connection_change(|
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>onConnectionChange</sb></ref>()
+            <ref src="method">NTgCalls.<sb>onConnectionChange</sb></ref>()
         </category-title>
         <subtext>
             <config id="ON_CONNECTION_CHANGE_DESC2"/>

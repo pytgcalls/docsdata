@@ -63,7 +63,7 @@ NTgCalls::get_media_devices()?;</syntax-highlight>
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>getMediaDevices</sb></ref>() <shi>: Promise&lt;MediaDevices&gt;</shi>
+            <shi>static</shi> <ref src="method">NTgCalls.<sb>getMediaDevices</sb></ref>() <shi>: MediaDevices</shi>
         </category-title>
         <subtext>
             <config id="GET_MEDIA_DEVICES_DESC2"/>

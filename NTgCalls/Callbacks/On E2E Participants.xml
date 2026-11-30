@@ -119,7 +119,7 @@ app.on_e2e_participants(|
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>onE2eParticipants</sb></ref>()
+            <ref src="method">NTgCalls.<sb>onE2eParticipants</sb></ref>()
         </category-title>
         <subtext>
             <config id="ON_E2E_PARTICIPANTS_DESC2"/>

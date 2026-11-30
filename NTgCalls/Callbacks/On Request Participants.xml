@@ -117,7 +117,7 @@ app.on_request_participants(|
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>onRequestParticipants</sb></ref>()
+            <ref src="method">NTgCalls.<sb>onRequestParticipants</sb></ref>()
         </category-title>
         <subtext>
             <config id="ON_REQUEST_PARTICIPANTS_DESC2"/>

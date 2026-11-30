@@ -135,7 +135,7 @@ app.on_frames(|
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>onFrames</sb></ref>()
+            <ref src="method">NTgCalls.<sb>onFrames</sb></ref>()
         </category-title>
         <subtext>
             <config id="ON_FRAMES_DESC2"/>

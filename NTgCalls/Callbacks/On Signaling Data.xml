@@ -119,7 +119,7 @@ app.on_signaling_data(|
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>onSignalingData</sb></ref>()
+            <ref src="method">NTgCalls.<sb>onSignalingData</sb></ref>()
         </category-title>
         <subtext>
             <config id="ON_SIGNALING_DATA_DESC2"/>

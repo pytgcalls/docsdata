@@ -14,7 +14,7 @@
         <syntax-highlight id="python" mark="3-6" language="python">
 from ntgcalls import NTgCalls
 
-NTgCalls.get_media_info(
+await NTgCalls.get_media_info(
     path,
     mode
 )</syntax-highlight>
@@ -29,7 +29,7 @@ ntg_result result = ntg_get_media_info(
         <syntax-highlight id="node" mark="3-6" language="javascript">
 const { NTgCalls } = require('ntgcalls');
 
-NTgCalls.getMediaInfo(
+await NTgCalls.getMediaInfo(
     path,
     mode
 );</syntax-highlight>
@@ -46,13 +46,13 @@ use ntgcalls::NTgCalls;
 NTgCalls::get_media_info(
     path,
     mode
-)?;</syntax-highlight>
+).await?;</syntax-highlight>
     </multisyntax>
     <separator/>
     <h2>Details</h2>
     <lang-block language="python" default="true">
         <category-title noref="true">
-            <ref src="method">NTgCalls.<sb>get_media_info</sb></ref>() <shi>-&gt; ntgcalls.MediaInfo</shi>
+            <shi>async</shi> <ref src="method">NTgCalls.<sb>get_media_info</sb></ref>() <shi>-&gt; ntgcalls.MediaInfo</shi>
         </category-title>
         <subtext>
             <config id="GET_MEDIA_INFO_DESC2"/>
@@ -126,7 +126,7 @@ NTgCalls::get_media_info(
     </lang-block>
     <lang-block language="rust">
         <category-title noref="true">
-            <shi>pub fn</shi> <ref src="method">NTgCalls::<sb>get_media_info</sb></ref>() <shi>-&gt; Result&lt;MediaInfo&gt;</shi>
+            <shi>pub async fn</shi> <ref src="method">NTgCalls::<sb>get_media_info</sb></ref>() <shi>-&gt; Result&lt;MediaInfo&gt;</shi>
         </category-title>
         <subtext>
             <config id="GET_MEDIA_INFO_DESC2"/>

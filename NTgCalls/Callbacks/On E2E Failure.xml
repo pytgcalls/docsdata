@@ -111,7 +111,7 @@ app.on_e2e_failure(|
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>onE2eFailure</sb></ref>()
+            <ref src="method">NTgCalls.<sb>onE2eFailure</sb></ref>()
         </category-title>
         <subtext>
             <config id="ON_E2E_FAILURE_DESC2"/>

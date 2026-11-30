@@ -127,7 +127,7 @@ app.on_stream_end(|
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>onStreamEnd</sb></ref>()
+            <ref src="method">NTgCalls.<sb>onStreamEnd</sb></ref>()
         </category-title>
         <subtext>
             <config id="ON_STREAM_END_DESC2"/>

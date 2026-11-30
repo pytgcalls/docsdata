@@ -63,7 +63,7 @@ NTgCalls::get_protocol()?;</syntax-highlight>
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>getProtocol</sb></ref>() <shi>: Promise&lt;Protocol&gt;</shi>
+            <shi>static</shi> <ref src="method">NTgCalls.<sb>getProtocol</sb></ref>() <shi>: Protocol</shi>
         </category-title>
         <subtext>
             <config id="GET_PROTOCOL_DESC2"/>

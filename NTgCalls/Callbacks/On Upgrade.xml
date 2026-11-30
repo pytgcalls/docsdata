@@ -119,7 +119,7 @@ app.on_upgrade(|
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>onUpgrade</sb></ref>()
+            <ref src="method">NTgCalls.<sb>onUpgrade</sb></ref>()
         </category-title>
         <subtext>
             <config id="ON_UPGRADE_DESC2"/>

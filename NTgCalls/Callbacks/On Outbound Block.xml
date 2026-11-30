@@ -119,7 +119,7 @@ app.on_outbound_block(|
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>onOutboundBlock</sb></ref>()
+            <ref src="method">NTgCalls.<sb>onOutboundBlock</sb></ref>()
         </category-title>
         <subtext>
             <config id="ON_OUTBOUND_BLOCK_DESC2"/>

@@ -111,7 +111,7 @@ app.on_request_broadcast_timestamp(|
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>onRequestBroadcastTimestamp</sb></ref>()
+            <ref src="method">NTgCalls.<sb>onRequestBroadcastTimestamp</sb></ref>()
         </category-title>
         <subtext>
             <config id="ON_REQUEST_BROADCAST_TIMESTAMP_DESC2"/>

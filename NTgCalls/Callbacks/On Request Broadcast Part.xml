@@ -119,7 +119,7 @@ app.on_request_broadcast_part(|
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>onRequestBroadcastPart</sb></ref>()
+            <ref src="method">NTgCalls.<sb>onRequestBroadcastPart</sb></ref>()
         </category-title>
         <subtext>
             <config id="ON_REQUEST_BROADCAST_PART_DESC2"/>

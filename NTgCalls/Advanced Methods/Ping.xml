@@ -63,7 +63,7 @@ NTgCalls::ping()?;</syntax-highlight>
     </lang-block>
     <lang-block language="node">
         <category-title noref="true">
-            <shi>static</shi> <ref src="method">NTgCalls.<sb>ping</sb></ref>() <shi>: Promise&lt;string&gt;</shi>
+            <shi>static</shi> <ref src="method">NTgCalls.<sb>ping</sb></ref>() <shi>: string</shi>
         </category-title>
         <subtext>
             <config id="PING_DESC2"/>
