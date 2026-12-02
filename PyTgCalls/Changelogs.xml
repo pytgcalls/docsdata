@@ -34,6 +34,7 @@
                 <item><text><b>Clearer Errors:</b> A missing FFmpeg now raises a clear <code>No executable found for the command</code> error instead of an internal one, and a file with an unsupported codec is rejected right away with the name of the codec.</text></item>
                 <item><text><b>Optional Arguments:</b> Optional fields of NTgCalls types can now be omitted in Python and Java, so <code>MediaDescription(microphone=...)</code> works without passing every source.</text></item>
                 <item><text><b>Screen Sharing Audio:</b> The <code>speaker</code> audio of a raw <docs-ref link="/PyTgCalls/Stream Descriptors/Stream">Stream</docs-ref> now reaches the other participants while you share your screen, and the audio shared by the screens of conference participants is now heard too.</text></item>
+                <item><text><b>Muting Keeps The Video:</b> <docs-ref link="/PyTgCalls/Stream Methods/Mute">mute()</docs-ref> now mutes only the microphone, so the camera and the screen sharing keep playing for the other participants instead of being shown as paused.</text></item>
                 <config id="BUG_FIX_CHANGELOGS"/>
             </list>
             <h3 noref="true">Breaking Changes</h3>
