@@ -33,6 +33,7 @@
                 <item><text><b>musl Support:</b> NTgCalls now ships musllinux builds for x86_64 and arm64 on PyPI, npm and crates.io, so it runs on Alpine Linux out of the box.</text></item>
                 <item><text><b>Clearer Errors:</b> A missing FFmpeg now raises a clear <code>No executable found for the command</code> error instead of an internal one, and a file with an unsupported codec is rejected right away with the name of the codec.</text></item>
                 <item><text><b>Optional Arguments:</b> Optional fields of NTgCalls types can now be omitted in Python and Java, so <code>MediaDescription(microphone=...)</code> works without passing every source.</text></item>
+                <item><text><b>Screen Sharing Audio:</b> The <code>speaker</code> audio of a raw <docs-ref link="/PyTgCalls/Stream Descriptors/Stream">Stream</docs-ref> now reaches the other participants while you share your screen, and the audio shared by the screens of conference participants is now heard too.</text></item>
                 <config id="BUG_FIX_CHANGELOGS"/>
             </list>
             <h3 noref="true">Breaking Changes</h3>
