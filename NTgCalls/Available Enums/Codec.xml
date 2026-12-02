@@ -26,6 +26,7 @@
                 <config id="CODEC_VP9_DESC"/>
                 <category-title><ref>Codec.<sb>AV1</sb></ref></category-title>
                 <config id="CODEC_AV1_DESC"/>
+                <category-title><ref>Codec.<sb>H265</sb></ref></category-title>
             </subtext>
         </subtext>
     </lang-block>
@@ -50,6 +51,7 @@
                 <config id="CODEC_VP9_DESC"/>
                 <category-title><ref><sb>NTG_CODEC_AV1</sb></ref></category-title>
                 <config id="CODEC_AV1_DESC"/>
+                <category-title><ref><sb>NTG_CODEC_H265</sb></ref></category-title>
             </subtext>
         </subtext>
     </lang-block>
@@ -74,6 +76,7 @@
                 <config id="CODEC_VP9_DESC"/>
                 <category-title><ref>Codec.<sb>AV1</sb></ref></category-title>
                 <config id="CODEC_AV1_DESC"/>
+                <category-title><ref>Codec.<sb>H265</sb></ref></category-title>
             </subtext>
         </subtext>
     </lang-block>
@@ -98,6 +101,7 @@
                 <config id="CODEC_VP9_DESC"/>
                 <category-title><ref>Codec.<sb>AV1</sb></ref></category-title>
                 <config id="CODEC_AV1_DESC"/>
+                <category-title><ref>Codec.<sb>H265</sb></ref></category-title>
             </subtext>
         </subtext>
     </lang-block>
@@ -122,6 +126,7 @@
                 <config id="CODEC_VP9_DESC"/>
                 <category-title><ref>Codec::<sb>Av1</sb></ref></category-title>
                 <config id="CODEC_AV1_DESC"/>
+                <category-title><ref>Codec::<sb>H265</sb></ref></category-title>
             </subtext>
         </subtext>
     </lang-block>
