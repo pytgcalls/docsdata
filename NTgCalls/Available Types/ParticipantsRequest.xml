@@ -1,6 +1,7 @@
 <!-- @generated from schema.ntl / DO NOT EDIT -->
 <page>
     <h1>ParticipantsRequest</h1>
+    <config id="PARTICIPANTS_REQUEST_DESC"/>
     <separator/>
     <h2>Details</h2>
     <lang-tabs id="languages"/>
