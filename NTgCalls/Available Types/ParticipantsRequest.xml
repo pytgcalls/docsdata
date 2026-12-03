@@ -13,6 +13,7 @@
                 <pg-title>PARAMETERS</pg-title>
                 <subtext>
                     <category-title><ref><sb>ssrcs</sb></ref>: <shi>list[int]</shi></category-title>
+                    <config id="PARTICIPANTS_REQUEST_SSRCS_DESC"/>
                 </subtext>
             </category>
         </subtext>
@@ -26,6 +27,7 @@
                 <pg-title>PARAMETERS</pg-title>
                 <subtext>
                     <category-title><ref><sb>ssrcs</sb></ref>: <shi language="c">uint32_t*</shi>, <ref><sb>ssrcs_len</sb></ref>: <shi language="c">size_t</shi></category-title>
+                    <config id="PARTICIPANTS_REQUEST_SSRCS_DESC"/>
                 </subtext>
             </category>
         </subtext>
@@ -39,6 +41,7 @@
                 <pg-title>PARAMETERS</pg-title>
                 <subtext>
                     <category-title><ref><sb>ssrcs</sb></ref>: <shi>number[]</shi></category-title>
+                    <config id="PARTICIPANTS_REQUEST_SSRCS_DESC"/>
                 </subtext>
             </category>
         </subtext>
@@ -52,6 +55,7 @@
                 <pg-title>PARAMETERS</pg-title>
                 <subtext>
                     <category-title><shi>java.util.List&lt;Integer&gt;</shi> <ref><sb>ssrcs</sb></ref></category-title>
+                    <config id="PARTICIPANTS_REQUEST_SSRCS_DESC"/>
                 </subtext>
             </category>
         </subtext>
@@ -65,6 +69,7 @@
                 <pg-title>PARAMETERS</pg-title>
                 <subtext>
                     <category-title><ref><sb>ssrcs</sb></ref>: <shi>Vec&lt;u32&gt;</shi></category-title>
+                    <config id="PARTICIPANTS_REQUEST_SSRCS_DESC"/>
                 </subtext>
             </category>
         </subtext>
