@@ -1,0 +1,72 @@
+<!-- @generated from schema.ntl / DO NOT EDIT -->
+<page>
+    <h1>HdrMapping</h1>
+    <separator/>
+    <h2>Details</h2>
+    <lang-tabs id="languages"/>
+    <lang-block language="python" default="true">
+        <category-title noref="true">
+            <shi>enum</shi> <ref src="class">ntgcalls.<sb>HdrMapping</sb></ref>
+        </category-title>
+        <subtext>
+            <pg-title>ENUMERATION MEMBERS</pg-title>
+            <subtext>
+                <category-title><ref>HdrMapping.<sb>AUTO</sb></ref></category-title>
+                <category-title><ref>HdrMapping.<sb>CPU</sb></ref></category-title>
+                <category-title><ref>HdrMapping.<sb>OFF</sb></ref></category-title>
+            </subtext>
+        </subtext>
+    </lang-block>
+    <lang-block language="c">
+        <category-title noref="true">
+            <ref><shi language="c">enum</shi> <sb src="class">ntg_hdr_mapping</sb></ref>
+        </category-title>
+        <subtext>
+            <pg-title>ENUMERATION MEMBERS</pg-title>
+            <subtext>
+                <category-title><ref><sb>NTG_HDR_MAPPING_AUTO</sb></ref></category-title>
+                <category-title><ref><sb>NTG_HDR_MAPPING_CPU</sb></ref></category-title>
+                <category-title><ref><sb>NTG_HDR_MAPPING_OFF</sb></ref></category-title>
+            </subtext>
+        </subtext>
+    </lang-block>
+    <lang-block language="node">
+        <category-title noref="true">
+            <shi>enum</shi> <ref src="class"><sb>HdrMapping</sb></ref>
+        </category-title>
+        <subtext>
+            <pg-title>ENUMERATION MEMBERS</pg-title>
+            <subtext>
+                <category-title><ref>HdrMapping.<sb>AUTO</sb></ref></category-title>
+                <category-title><ref>HdrMapping.<sb>CPU</sb></ref></category-title>
+                <category-title><ref>HdrMapping.<sb>OFF</sb></ref></category-title>
+            </subtext>
+        </subtext>
+    </lang-block>
+    <lang-block language="java">
+        <category-title noref="true">
+            <shi>enum</shi> <ref src="class"><sb>HdrMapping</sb></ref>
+        </category-title>
+        <subtext>
+            <pg-title>ENUMERATION MEMBERS</pg-title>
+            <subtext>
+                <category-title><ref>HdrMapping.<sb>AUTO</sb></ref></category-title>
+                <category-title><ref>HdrMapping.<sb>CPU</sb></ref></category-title>
+                <category-title><ref>HdrMapping.<sb>OFF</sb></ref></category-title>
+            </subtext>
+        </subtext>
+    </lang-block>
+    <lang-block language="rust">
+        <category-title noref="true">
+            <shi>pub enum</shi> <ref src="class"><sb>HdrMapping</sb></ref>
+        </category-title>
+        <subtext>
+            <pg-title>ENUMERATION MEMBERS</pg-title>
+            <subtext>
+                <category-title><ref>HdrMapping::<sb>Auto</sb></ref></category-title>
+                <category-title><ref>HdrMapping::<sb>Cpu</sb></ref></category-title>
+                <category-title><ref>HdrMapping::<sb>Off</sb></ref></category-title>
+            </subtext>
+        </subtext>
+    </lang-block>
+</page>

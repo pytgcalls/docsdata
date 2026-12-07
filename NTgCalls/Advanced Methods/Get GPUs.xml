@@ -1,0 +1,85 @@
+<!-- @generated from schema.ntl / DO NOT EDIT -->
+<page>
+    <h1>Get GPUs</h1>
+    <h3>Example</h3>
+    <multisyntax id="languages">
+        <tabs>
+            <tab id="python">Python</tab>
+            <tab id="c">C</tab>
+            <tab id="node">Node.js</tab>
+            <tab id="java">Java</tab>
+            <tab id="rust">Rust</tab>
+        </tabs>
+        <syntax-highlight id="python" mark="3" language="python">
+from ntgcalls import NTgCalls
+
+await NTgCalls.get_gpus()</syntax-highlight>
+        <syntax-highlight id="c" mark="3-5" language="c">
+#include "ntgcalls.h"
+
+ntg_result result = ntg_get_gpus(
+    &amp;out, &amp;out_len
+);</syntax-highlight>
+        <syntax-highlight id="node" mark="3" language="javascript">
+const { NTgCalls } = require('ntgcalls');
+
+await NTgCalls.getGpus();</syntax-highlight>
+        <syntax-highlight id="java" mark="3" language="java">
+import io.github.pytgcalls.NTgCalls;
+
+NTgCalls.getGpus();</syntax-highlight>
+        <syntax-highlight id="rust" mark="3" language="rust">
+use ntgcalls::NTgCalls;
+
+NTgCalls::get_gpus().await?;</syntax-highlight>
+    </multisyntax>
+    <separator/>
+    <h2>Details</h2>
+    <lang-block language="python" default="true">
+        <category-title noref="true">
+            <shi>async</shi> <ref src="method">NTgCalls.<sb>get_gpus</sb></ref>() <shi>-&gt; list[ntgcalls.GpuInfo]</shi>
+        </category-title>
+        <subtext>
+            <br/>
+        </subtext>
+    </lang-block>
+    <lang-block language="c">
+        <category-title noref="true">
+            <ref><shi language="c">ntg_result</shi> <sb src="method">ntg_get_gpus</sb></ref>()
+        </category-title>
+        <subtext>
+            <br/>
+            <category>
+                <pg-title>PARAMETERS</pg-title>
+                <subtext>
+                    <category-title><ref><sb>out</sb></ref>: <shi language="c">ntg_gpu_info**</shi>, <ref><sb>out_len</sb></ref>: <shi language="c">size_t*</shi></category-title>
+                    <config id="C_OUT_LEN_DESC"/>
+                </subtext>
+            </category>
+        </subtext>
+    </lang-block>
+    <lang-block language="node">
+        <category-title noref="true">
+            <shi>static</shi> <ref src="method">NTgCalls.<sb>getGpus</sb></ref>() <shi>: Promise&lt;GpuInfo[]&gt;</shi>
+        </category-title>
+        <subtext>
+            <br/>
+        </subtext>
+    </lang-block>
+    <lang-block language="java">
+        <category-title noref="true">
+            <shi>static</shi> <shi>java.util.List&lt;GpuInfo&gt;</shi> <ref src="method">NTgCalls.<sb>getGpus</sb></ref>()
+        </category-title>
+        <subtext>
+            <br/>
+        </subtext>
+    </lang-block>
+    <lang-block language="rust">
+        <category-title noref="true">
+            <shi>pub async fn</shi> <ref src="method">NTgCalls::<sb>get_gpus</sb></ref>() <shi>-&gt; Result&lt;Vec&lt;GpuInfo&gt;&gt;</shi>
+        </category-title>
+        <subtext>
+            <br/>
+        </subtext>
+    </lang-block>
+</page>

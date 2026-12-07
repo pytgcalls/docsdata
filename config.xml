@@ -2027,6 +2027,7 @@
       <file>Get Connection Mode.xml</file>
       <file>Get E2E Participants.xml</file>
       <file>Get Emojis Fingerprint.xml</file>
+      <file>Get GPUs.xml</file>
       <file>Get Media Devices.xml</file>
       <file>Get Media Info.xml</file>
       <file>Get Protocol.xml</file>
@@ -2066,6 +2067,7 @@
       <file>DhConfig.xml</file>
       <file>Frame.xml</file>
       <file>FrameData.xml</file>
+      <file>GpuInfo.xml</file>
       <file>MediaDescription.xml</file>
       <file>MediaDevices.xml</file>
       <file>MediaInfo.xml</file>
@@ -2088,6 +2090,7 @@
       <file>ConnectionMode.xml</file>
       <file>ConnectionState.xml</file>
       <file>Format.xml</file>
+      <file>HdrMapping.xml</file>
       <file>MediaSegmentPartStatus.xml</file>
       <file>MediaSegmentQuality.xml</file>
       <file>MediaSource.xml</file>

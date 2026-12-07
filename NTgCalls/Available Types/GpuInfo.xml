@@ -1,0 +1,92 @@
+<!-- @generated from schema.ntl / DO NOT EDIT -->
+<page>
+    <h1>GpuInfo</h1>
+    <separator/>
+    <h2>Details</h2>
+    <lang-tabs id="languages"/>
+    <lang-block language="python" default="true">
+        <category-title noref="true">
+            <shi>class</shi> <ref src="class">ntgcalls.<sb>GpuInfo</sb></ref>()
+        </category-title>
+        <subtext>
+            <category>
+                <pg-title>PARAMETERS</pg-title>
+                <subtext>
+                    <category-title><ref><sb>id</sb></ref>: <shi>str</shi></category-title>
+                    <category-title><ref><sb>name</sb></ref>: <shi>str</shi></category-title>
+                    <category-title><ref><sb>decoders</sb></ref>: <shi>list[str]</shi></category-title>
+                    <category-title><ref><sb>encoders</sb></ref>: <shi>list[str]</shi></category-title>
+                    <category-title><ref><sb>is_software</sb></ref>: <shi>bool</shi></category-title>
+                </subtext>
+            </category>
+        </subtext>
+    </lang-block>
+    <lang-block language="c">
+        <category-title noref="true">
+            <ref><shi language="c">struct</shi> <sb src="class">ntg_gpu_info</sb></ref>
+        </category-title>
+        <subtext>
+            <category>
+                <pg-title>PARAMETERS</pg-title>
+                <subtext>
+                    <category-title><ref><sb>id</sb></ref>: <shi language="c">char*</shi></category-title>
+                    <category-title><ref><sb>name</sb></ref>: <shi language="c">char*</shi></category-title>
+                    <category-title><ref><sb>decoders</sb></ref>: <shi language="c">char**</shi>, <ref><sb>decoders_len</sb></ref>: <shi language="c">size_t</shi></category-title>
+                    <category-title><ref><sb>encoders</sb></ref>: <shi language="c">char**</shi>, <ref><sb>encoders_len</sb></ref>: <shi language="c">size_t</shi></category-title>
+                    <category-title><ref><sb>is_software</sb></ref>: <shi language="c">bool</shi></category-title>
+                </subtext>
+            </category>
+        </subtext>
+    </lang-block>
+    <lang-block language="node">
+        <category-title noref="true">
+            <shi>interface</shi> <ref src="class"><sb>GpuInfo</sb></ref>
+        </category-title>
+        <subtext>
+            <category>
+                <pg-title>PARAMETERS</pg-title>
+                <subtext>
+                    <category-title><ref><sb>id</sb></ref>: <shi>string</shi></category-title>
+                    <category-title><ref><sb>name</sb></ref>: <shi>string</shi></category-title>
+                    <category-title><ref><sb>decoders</sb></ref>: <shi>string[]</shi></category-title>
+                    <category-title><ref><sb>encoders</sb></ref>: <shi>string[]</shi></category-title>
+                    <category-title><ref><sb>isSoftware</sb></ref>: <shi>boolean</shi></category-title>
+                </subtext>
+            </category>
+        </subtext>
+    </lang-block>
+    <lang-block language="java">
+        <category-title noref="true">
+            <shi>class</shi> <ref src="class"><sb>GpuInfo</sb></ref>
+        </category-title>
+        <subtext>
+            <category>
+                <pg-title>PARAMETERS</pg-title>
+                <subtext>
+                    <category-title><shi>String</shi> <ref><sb>id</sb></ref></category-title>
+                    <category-title><shi>String</shi> <ref><sb>name</sb></ref></category-title>
+                    <category-title><shi>java.util.List&lt;String&gt;</shi> <ref><sb>decoders</sb></ref></category-title>
+                    <category-title><shi>java.util.List&lt;String&gt;</shi> <ref><sb>encoders</sb></ref></category-title>
+                    <category-title><shi>boolean</shi> <ref><sb>is_software</sb></ref></category-title>
+                </subtext>
+            </category>
+        </subtext>
+    </lang-block>
+    <lang-block language="rust">
+        <category-title noref="true">
+            <shi>pub struct</shi> <ref src="class"><sb>GpuInfo</sb></ref>
+        </category-title>
+        <subtext>
+            <category>
+                <pg-title>PARAMETERS</pg-title>
+                <subtext>
+                    <category-title><ref><sb>id</sb></ref>: <shi>String</shi></category-title>
+                    <category-title><ref><sb>name</sb></ref>: <shi>String</shi></category-title>
+                    <category-title><ref><sb>decoders</sb></ref>: <shi>Vec&lt;String&gt;</shi></category-title>
+                    <category-title><ref><sb>encoders</sb></ref>: <shi>Vec&lt;String&gt;</shi></category-title>
+                    <category-title><ref><sb>is_software</sb></ref>: <shi>bool</shi></category-title>
+                </subtext>
+            </category>
+        </subtext>
+    </lang-block>
+</page>

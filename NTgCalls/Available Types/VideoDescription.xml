@@ -27,6 +27,9 @@
                     <config id="KEEP_OPEN_DESC"/>
                     <category-title><ref><sb>format</sb></ref>: <shi>Optional</shi>[<shi>ntgcalls.Format</shi>]</category-title>
                     <config id="VIDEO_FORMAT_DESC"/>
+                    <category-title><ref><sb>decoder</sb></ref>: <shi>Optional</shi>[<shi>str</shi>]</category-title>
+                    <category-title><ref><sb>encoder</sb></ref>: <shi>Optional</shi>[<shi>str</shi>]</category-title>
+                    <category-title><ref><sb>hdr</sb></ref>: <shi>Optional</shi>[<shi>ntgcalls.HdrMapping</shi>]</category-title>
                 </subtext>
             </category>
         </subtext>
@@ -53,6 +56,9 @@
                     <config id="KEEP_OPEN_DESC"/>
                     <category-title><ref><sb>format</sb></ref>: <shi language="c">ntg_format*</shi></category-title>
                     <config id="VIDEO_FORMAT_DESC"/>
+                    <category-title><ref><sb>decoder</sb></ref>: <shi language="c">char*</shi></category-title>
+                    <category-title><ref><sb>encoder</sb></ref>: <shi language="c">char*</shi></category-title>
+                    <category-title><ref><sb>hdr</sb></ref>: <shi language="c">ntg_hdr_mapping*</shi></category-title>
                 </subtext>
             </category>
         </subtext>
@@ -79,6 +85,9 @@
                     <config id="KEEP_OPEN_DESC"/>
                     <category-title><ref><sb>format</sb></ref><shi>?</shi>: <shi>Format</shi></category-title>
                     <config id="VIDEO_FORMAT_DESC"/>
+                    <category-title><ref><sb>decoder</sb></ref><shi>?</shi>: <shi>string</shi></category-title>
+                    <category-title><ref><sb>encoder</sb></ref><shi>?</shi>: <shi>string</shi></category-title>
+                    <category-title><ref><sb>hdr</sb></ref><shi>?</shi>: <shi>HdrMapping</shi></category-title>
                 </subtext>
             </category>
         </subtext>
@@ -105,6 +114,9 @@
                     <config id="KEEP_OPEN_DESC"/>
                     <category-title><shi>Format</shi> <ref><sb>format</sb></ref></category-title>
                     <config id="VIDEO_FORMAT_DESC"/>
+                    <category-title><shi>String</shi> <ref><sb>decoder</sb></ref></category-title>
+                    <category-title><shi>String</shi> <ref><sb>encoder</sb></ref></category-title>
+                    <category-title><shi>HdrMapping</shi> <ref><sb>hdr</sb></ref></category-title>
                 </subtext>
             </category>
         </subtext>
@@ -131,6 +143,9 @@
                     <config id="KEEP_OPEN_DESC"/>
                     <category-title><ref><sb>format</sb></ref>: <shi>Option&lt;Format&gt;</shi></category-title>
                     <config id="VIDEO_FORMAT_DESC"/>
+                    <category-title><ref><sb>decoder</sb></ref>: <shi>Option&lt;String&gt;</shi></category-title>
+                    <category-title><ref><sb>encoder</sb></ref>: <shi>Option&lt;String&gt;</shi></category-title>
+                    <category-title><ref><sb>hdr</sb></ref>: <shi>Option&lt;HdrMapping&gt;</shi></category-title>
                 </subtext>
             </category>
         </subtext>
