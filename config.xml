@@ -735,6 +735,66 @@
     <text>Get all the available media devices.</text>
   </option>
 
+  <option id="GET_GPUS_DESC">
+    <text>This method lists the GPUs that can decode or encode video, followed by the CPU, so each video can choose where it is processed through the <code>decoder</code> and <code>encoder</code> of <docs-ref link="/NTgCalls/Available Types/VideoDescription">VideoDescription</docs-ref>.</text>
+  </option>
+
+  <option id="GET_GPUS_DESC2">
+    <text>Get the GPUs and the CPU that can decode and encode video.</text>
+  </option>
+
+  <option id="GPU_INFO_DESC">
+    <text>A GPU, or the CPU, with the video codecs it can decode and encode.</text>
+  </option>
+
+  <option id="GPU_ID_DESC">
+    <subtext><text>Stable identifier made of the hardware API and the adapter index, like <code>cuda:0</code> or <code>vaapi:1</code>, or <code>software</code> for the CPU. Pass it as <code>decoder</code> or <code>encoder</code> to use this device.</text></subtext>
+  </option>
+
+  <option id="GPU_NAME_DESC">
+    <subtext><text>Human readable name of the GPU or of the CPU.</text></subtext>
+  </option>
+
+  <option id="DECODERS_DESC">
+    <subtext><text>Codecs this device can decode, like <code>H264</code>, <code>H265</code>, <code>AV1</code>, <code>VP8</code> and <code>VP9</code>.</text></subtext>
+  </option>
+
+  <option id="ENCODERS_DESC">
+    <subtext><text>Codecs this device can encode.</text></subtext>
+  </option>
+
+  <option id="IS_SOFTWARE_DESC">
+    <subtext><text>True for the CPU entry, which is always listed last.</text></subtext>
+  </option>
+
+  <option id="DECODER_DESC">
+    <subtext><text>Where the video is decoded: the <code>id</code> of a GPU from get_gpus(), <code>software</code> for the CPU, or None to let NTgCalls choose. A missing or failing GPU logs a warning and falls back to the automatic choice.</text></subtext>
+  </option>
+
+  <option id="ENCODER_DESC">
+    <subtext><text>Where the video is encoded, with the same values as <code>decoder</code>. Decoding and encoding on the same GPU keeps the frames in video memory, using different ones copies each frame through RAM.</text></subtext>
+  </option>
+
+  <option id="HDR_DESC">
+    <subtext><text>How an HDR video is converted to the SDR colors sent in the call. None behaves as <code>AUTO</code>.</text></subtext>
+  </option>
+
+  <option id="HDR_MAPPING_DESC">
+    <text>Enumeration of the ways an HDR video is converted to the SDR colors sent in the call.</text>
+  </option>
+
+  <option id="HDR_MAPPING_AUTO_DESC">
+    <subtext><text>Default. Maps the colors on the GPU, with libplacebo on Linux and Windows and VideoToolbox on macOS, and on the CPU when no GPU can do it.</text></subtext>
+  </option>
+
+  <option id="HDR_MAPPING_CPU_DESC">
+    <subtext><text>Maps the colors on the CPU, which can be faster than older GPUs on 4K video.</text></subtext>
+  </option>
+
+  <option id="HDR_MAPPING_OFF_DESC">
+    <subtext><text>Sends the HDR colors as they are, without converting them. The lightest choice, but the video looks washed out.</text></subtext>
+  </option>
+
   <option id="GET_MEDIA_INFO_DESC">
     <text>This method tells what NTgCalls can do with a file on its own, without FFmpeg: with <code>CAPTURE</code> it opens the file and describes its tracks, with <code>PLAYBACK</code> it describes what a recording to that path would contain.</text>
   </option>
@@ -2140,6 +2200,7 @@
       <file>Device.xml</file>
       <file>Direction.xml</file>
       <file>ExternalMedia.xml</file>
+      <file>HdrMapping.xml</file>
       <file>GroupCallMessage Action.xml</file>
       <file>GroupCallParticipant Action.xml</file>
       <file>MediaStream Flags.xml</file>
@@ -2194,6 +2255,7 @@
       <file>GroupCallConfig.xml</file>
       <file>GroupCallMessage.xml</file>
       <file>GroupCallParticipant.xml</file>
+      <file>GpuDevice.xml</file>
       <file>InputDevice.xml</file>
       <file>ScreenDevice.xml</file>
       <file>SourceInfo.xml</file>

@@ -1,0 +1,24 @@
+<page>
+    <h1>GpuDevice</h1>
+    <br/>
+    <category-title noref="true">
+        <shi>class</shi> <ref src="class">pytgcalls.media_devices.<sb>GpuDevice</sb></ref>
+    </category-title>
+    <subtext>
+        <text>A GPU, or the CPU, that can decode and encode video.</text>
+        <br/>
+        <pg-title>PROPERTIES</pg-title>
+        <subtext>
+            <category-title><ref><sb>id</sb></ref> <shi>-> str</shi></category-title>
+            <config id="GPU_ID_DESC"/>
+            <category-title><ref><sb>title</sb></ref> <shi>-> str</shi></category-title>
+            <config id="GPU_NAME_DESC"/>
+            <category-title><ref><sb>decoders</sb></ref> <shi>-> list</shi>[<shi>str</shi>]</category-title>
+            <config id="DECODERS_DESC"/>
+            <category-title><ref><sb>encoders</sb></ref> <shi>-> list</shi>[<shi>str</shi>]</category-title>
+            <config id="ENCODERS_DESC"/>
+            <category-title><ref><sb>is_software</sb></ref> <shi>-> bool</shi></category-title>
+            <config id="IS_SOFTWARE_DESC"/>
+        </subtext>
+    </subtext>
+</page>

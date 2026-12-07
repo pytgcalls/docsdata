@@ -1,0 +1,22 @@
+<page>
+    <h1>HdrMapping</h1>
+    <br/>
+    <category-title noref="true">
+        <shi>class</shi> <ref src="enum">pytgcalls.types.<sb>HdrMapping</sb></ref>
+    </category-title>
+    <subtext>
+        <text>Enumeration of the ways an HDR video is converted to the SDR colors sent in the call.</text>
+        <br/>
+        <pg-title>ENUMERATION MEMBERS</pg-title>
+        <subtext>
+            <category-title><ref><sb>AUTO</sb></ref></category-title>
+            <config id="HDR_MAPPING_AUTO_DESC"/>
+
+            <category-title><ref><sb>CPU</sb></ref></category-title>
+            <config id="HDR_MAPPING_CPU_DESC"/>
+
+            <category-title><ref><sb>OFF</sb></ref></category-title>
+            <config id="HDR_MAPPING_OFF_DESC"/>
+        </subtext>
+    </subtext>
+</page>

@@ -108,6 +108,10 @@
             <column>A simple example about using Py-TgCalls with Telethon</column>
         </item>
         <item>
+            <column><ref-shi url="example/video_acceleration/example_gpu.py">video_acceleration</ref-shi></column>
+            <column>List the GPUs and choose where a video is decoded, encoded and converted from HDR</column>
+        </item>
+        <item>
             <column><ref-shi url="example/video_calls/example_piped_video.py">video_calls</ref-shi></column>
             <column>Play audio and video using ffmpeg for live conversion (with integrated ffmpeg)</column>
         </item>

@@ -16,6 +16,15 @@
 
             <category-title><ref>adjust_by_height</ref>: <shi>bool</shi></category-title>
             <subtext><text>Adjust the video resolution by height instead of width.</text></subtext>
+
+            <category-title><ref>decoder</ref>: <shi>Optional</shi>[<shi>str</shi>]</category-title>
+            <config id="DECODER_DESC"/>
+
+            <category-title><ref>encoder</ref>: <shi>Optional</shi>[<shi>str</shi>]</category-title>
+            <config id="ENCODER_DESC"/>
+
+            <category-title><ref>hdr</ref>: <shi>Optional</shi>[<docs-ref link="/PyTgCalls/Available Enums/HdrMapping">HdrMapping</docs-ref>]</category-title>
+            <config id="HDR_DESC"/>
         </subtext>
         <br/>
         <pg-title>STATIC METHODS</pg-title>

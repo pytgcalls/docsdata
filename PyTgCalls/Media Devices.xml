@@ -46,6 +46,9 @@
 
                     <category-title><ref><sb>screen_devices</sb></ref>() <shi>-> list</shi>[<docs-ref link="/PyTgCalls/Advanced Types/ScreenDevice">pytgcalls.ScreenDevice</docs-ref>]</category-title>
                     <subtext><text>Retrieve a list of available screen devices</text></subtext>
+
+                    <category-title><shi>async</shi> <ref><sb>gpu_devices</sb></ref>() <shi>-> list</shi>[<docs-ref link="/PyTgCalls/Advanced Types/GpuDevice">pytgcalls.GpuDevice</docs-ref>]</category-title>
+                    <subtext><text>Retrieve the GPUs that can decode or encode video, followed by the CPU. Pass an <code>id</code> to the <code>decoder</code> or <code>encoder</code> of <docs-ref link="/PyTgCalls/Stream Descriptors/VideoParameters">VideoParameters</docs-ref> to choose where a video is processed.</text></subtext>
                 </subtext>
             </category>
         </subtext>
