@@ -25,6 +25,9 @@
 
             <category-title><ref>hdr</ref>: <shi>Optional</shi>[<docs-ref link="/PyTgCalls/Available Enums/HdrMapping">HdrMapping</docs-ref>]</category-title>
             <config id="HDR_DESC"/>
+
+            <category-title><ref>adaptive_frame_rate</ref>: <shi>Optional</shi>[<shi>bool</shi>]</category-title>
+            <config id="ADAPTIVE_FPS_DESC"/>
         </subtext>
         <br/>
         <pg-title>STATIC METHODS</pg-title>

@@ -779,6 +779,10 @@
     <subtext><text>How an HDR video is converted to the SDR colors sent in the call. None behaves as <code>AUTO</code>.</text></subtext>
   </option>
 
+  <option id="ADAPTIVE_FPS_DESC">
+    <subtext><text>When a video has to be re-encoded, lowers its frame rate while the bandwidth is too low for the resolution, so each frame keeps enough detail instead of breaking into blocks, and raises it again when the bandwidth returns. Experimental and off by default, None behaves as False.</text></subtext>
+  </option>
+
   <option id="HDR_MAPPING_DESC">
     <text>Enumeration of the ways an HDR video is converted to the SDR colors sent in the call.</text>
   </option>
