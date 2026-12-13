@@ -30,6 +30,7 @@
                     <category-title><ref><sb>decoder</sb></ref>: <shi>Optional</shi>[<shi>str</shi>]</category-title>
                     <category-title><ref><sb>encoder</sb></ref>: <shi>Optional</shi>[<shi>str</shi>]</category-title>
                     <category-title><ref><sb>hdr</sb></ref>: <shi>Optional</shi>[<shi>ntgcalls.HdrMapping</shi>]</category-title>
+                    <category-title><ref><sb>adaptive_fps</sb></ref>: <shi>Optional</shi>[<shi>bool</shi>]</category-title>
                 </subtext>
             </category>
         </subtext>
@@ -59,6 +60,7 @@
                     <category-title><ref><sb>decoder</sb></ref>: <shi language="c">char*</shi></category-title>
                     <category-title><ref><sb>encoder</sb></ref>: <shi language="c">char*</shi></category-title>
                     <category-title><ref><sb>hdr</sb></ref>: <shi language="c">ntg_hdr_mapping*</shi></category-title>
+                    <category-title><ref><sb>adaptive_fps</sb></ref>: <shi language="c">bool*</shi></category-title>
                 </subtext>
             </category>
         </subtext>
@@ -88,6 +90,7 @@
                     <category-title><ref><sb>decoder</sb></ref><shi>?</shi>: <shi>string</shi></category-title>
                     <category-title><ref><sb>encoder</sb></ref><shi>?</shi>: <shi>string</shi></category-title>
                     <category-title><ref><sb>hdr</sb></ref><shi>?</shi>: <shi>HdrMapping</shi></category-title>
+                    <category-title><ref><sb>adaptiveFps</sb></ref><shi>?</shi>: <shi>boolean</shi></category-title>
                 </subtext>
             </category>
         </subtext>
@@ -117,6 +120,7 @@
                     <category-title><shi>String</shi> <ref><sb>decoder</sb></ref></category-title>
                     <category-title><shi>String</shi> <ref><sb>encoder</sb></ref></category-title>
                     <category-title><shi>HdrMapping</shi> <ref><sb>hdr</sb></ref></category-title>
+                    <category-title><shi>Boolean</shi> <ref><sb>adaptive_fps</sb></ref></category-title>
                 </subtext>
             </category>
         </subtext>
@@ -146,6 +150,7 @@
                     <category-title><ref><sb>decoder</sb></ref>: <shi>Option&lt;String&gt;</shi></category-title>
                     <category-title><ref><sb>encoder</sb></ref>: <shi>Option&lt;String&gt;</shi></category-title>
                     <category-title><ref><sb>hdr</sb></ref>: <shi>Option&lt;HdrMapping&gt;</shi></category-title>
+                    <category-title><ref><sb>adaptive_fps</sb></ref>: <shi>Option&lt;bool&gt;</shi></category-title>
                 </subtext>
             </category>
         </subtext>
