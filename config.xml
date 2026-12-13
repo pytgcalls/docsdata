@@ -780,7 +780,7 @@
   </option>
 
   <option id="ADAPTIVE_FPS_DESC">
-    <subtext><text>When a video has to be re-encoded, lowers its frame rate while the bandwidth is too low for the resolution, so each frame keeps enough detail instead of breaking into blocks, and raises it again when the bandwidth returns. Experimental and off by default, None behaves as False.</text></subtext>
+    <subtext><text>When a video has to be re-encoded and the bandwidth is too low for its resolution, lowers the resolution, down to a quarter, and then the frame rate, so each frame keeps enough detail instead of breaking into blocks, and raises them again when the bandwidth returns. Experimental and off by default, None behaves as False.</text></subtext>
   </option>
 
   <option id="HDR_MAPPING_DESC">
