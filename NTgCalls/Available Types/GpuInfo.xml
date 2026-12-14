@@ -1,6 +1,7 @@
 <!-- @generated from schema.ntl / DO NOT EDIT -->
 <page>
     <h1>GpuInfo</h1>
+    <config id="GPU_INFO_DESC"/>
     <separator/>
     <h2>Details</h2>
     <lang-tabs id="languages"/>
@@ -13,10 +14,15 @@
                 <pg-title>PARAMETERS</pg-title>
                 <subtext>
                     <category-title><ref><sb>id</sb></ref>: <shi>str</shi></category-title>
+                    <config id="GPU_ID_DESC"/>
                     <category-title><ref><sb>name</sb></ref>: <shi>str</shi></category-title>
+                    <config id="GPU_NAME_DESC"/>
                     <category-title><ref><sb>decoders</sb></ref>: <shi>list[str]</shi></category-title>
+                    <config id="DECODERS_DESC"/>
                     <category-title><ref><sb>encoders</sb></ref>: <shi>list[str]</shi></category-title>
+                    <config id="ENCODERS_DESC"/>
                     <category-title><ref><sb>is_software</sb></ref>: <shi>bool</shi></category-title>
+                    <config id="IS_SOFTWARE_DESC"/>
                 </subtext>
             </category>
         </subtext>
@@ -30,10 +36,15 @@
                 <pg-title>PARAMETERS</pg-title>
                 <subtext>
                     <category-title><ref><sb>id</sb></ref>: <shi language="c">char*</shi></category-title>
+                    <config id="GPU_ID_DESC"/>
                     <category-title><ref><sb>name</sb></ref>: <shi language="c">char*</shi></category-title>
+                    <config id="GPU_NAME_DESC"/>
                     <category-title><ref><sb>decoders</sb></ref>: <shi language="c">char**</shi>, <ref><sb>decoders_len</sb></ref>: <shi language="c">size_t</shi></category-title>
+                    <config id="DECODERS_DESC"/>
                     <category-title><ref><sb>encoders</sb></ref>: <shi language="c">char**</shi>, <ref><sb>encoders_len</sb></ref>: <shi language="c">size_t</shi></category-title>
+                    <config id="ENCODERS_DESC"/>
                     <category-title><ref><sb>is_software</sb></ref>: <shi language="c">bool</shi></category-title>
+                    <config id="IS_SOFTWARE_DESC"/>
                 </subtext>
             </category>
         </subtext>
@@ -47,10 +58,15 @@
                 <pg-title>PARAMETERS</pg-title>
                 <subtext>
                     <category-title><ref><sb>id</sb></ref>: <shi>string</shi></category-title>
+                    <config id="GPU_ID_DESC"/>
                     <category-title><ref><sb>name</sb></ref>: <shi>string</shi></category-title>
+                    <config id="GPU_NAME_DESC"/>
                     <category-title><ref><sb>decoders</sb></ref>: <shi>string[]</shi></category-title>
+                    <config id="DECODERS_DESC"/>
                     <category-title><ref><sb>encoders</sb></ref>: <shi>string[]</shi></category-title>
+                    <config id="ENCODERS_DESC"/>
                     <category-title><ref><sb>isSoftware</sb></ref>: <shi>boolean</shi></category-title>
+                    <config id="IS_SOFTWARE_DESC"/>
                 </subtext>
             </category>
         </subtext>
@@ -64,10 +80,15 @@
                 <pg-title>PARAMETERS</pg-title>
                 <subtext>
                     <category-title><shi>String</shi> <ref><sb>id</sb></ref></category-title>
+                    <config id="GPU_ID_DESC"/>
                     <category-title><shi>String</shi> <ref><sb>name</sb></ref></category-title>
+                    <config id="GPU_NAME_DESC"/>
                     <category-title><shi>java.util.List&lt;String&gt;</shi> <ref><sb>decoders</sb></ref></category-title>
+                    <config id="DECODERS_DESC"/>
                     <category-title><shi>java.util.List&lt;String&gt;</shi> <ref><sb>encoders</sb></ref></category-title>
+                    <config id="ENCODERS_DESC"/>
                     <category-title><shi>boolean</shi> <ref><sb>is_software</sb></ref></category-title>
+                    <config id="IS_SOFTWARE_DESC"/>
                 </subtext>
             </category>
         </subtext>
@@ -81,10 +102,15 @@
                 <pg-title>PARAMETERS</pg-title>
                 <subtext>
                     <category-title><ref><sb>id</sb></ref>: <shi>String</shi></category-title>
+                    <config id="GPU_ID_DESC"/>
                     <category-title><ref><sb>name</sb></ref>: <shi>String</shi></category-title>
+                    <config id="GPU_NAME_DESC"/>
                     <category-title><ref><sb>decoders</sb></ref>: <shi>Vec&lt;String&gt;</shi></category-title>
+                    <config id="DECODERS_DESC"/>
                     <category-title><ref><sb>encoders</sb></ref>: <shi>Vec&lt;String&gt;</shi></category-title>
+                    <config id="ENCODERS_DESC"/>
                     <category-title><ref><sb>is_software</sb></ref>: <shi>bool</shi></category-title>
+                    <config id="IS_SOFTWARE_DESC"/>
                 </subtext>
             </category>
         </subtext>

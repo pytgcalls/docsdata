@@ -1,6 +1,7 @@
 <!-- @generated from schema.ntl / DO NOT EDIT -->
 <page>
     <h1>HdrMapping</h1>
+    <config id="HDR_MAPPING_DESC"/>
     <separator/>
     <h2>Details</h2>
     <lang-tabs id="languages"/>
@@ -12,8 +13,11 @@
             <pg-title>ENUMERATION MEMBERS</pg-title>
             <subtext>
                 <category-title><ref>HdrMapping.<sb>AUTO</sb></ref></category-title>
+                <config id="HDR_MAPPING_AUTO_DESC"/>
                 <category-title><ref>HdrMapping.<sb>CPU</sb></ref></category-title>
+                <config id="HDR_MAPPING_CPU_DESC"/>
                 <category-title><ref>HdrMapping.<sb>OFF</sb></ref></category-title>
+                <config id="HDR_MAPPING_OFF_DESC"/>
             </subtext>
         </subtext>
     </lang-block>
@@ -25,8 +29,11 @@
             <pg-title>ENUMERATION MEMBERS</pg-title>
             <subtext>
                 <category-title><ref><sb>NTG_HDR_MAPPING_AUTO</sb></ref></category-title>
+                <config id="HDR_MAPPING_AUTO_DESC"/>
                 <category-title><ref><sb>NTG_HDR_MAPPING_CPU</sb></ref></category-title>
+                <config id="HDR_MAPPING_CPU_DESC"/>
                 <category-title><ref><sb>NTG_HDR_MAPPING_OFF</sb></ref></category-title>
+                <config id="HDR_MAPPING_OFF_DESC"/>
             </subtext>
         </subtext>
     </lang-block>
@@ -38,8 +45,11 @@
             <pg-title>ENUMERATION MEMBERS</pg-title>
             <subtext>
                 <category-title><ref>HdrMapping.<sb>AUTO</sb></ref></category-title>
+                <config id="HDR_MAPPING_AUTO_DESC"/>
                 <category-title><ref>HdrMapping.<sb>CPU</sb></ref></category-title>
+                <config id="HDR_MAPPING_CPU_DESC"/>
                 <category-title><ref>HdrMapping.<sb>OFF</sb></ref></category-title>
+                <config id="HDR_MAPPING_OFF_DESC"/>
             </subtext>
         </subtext>
     </lang-block>
@@ -51,8 +61,11 @@
             <pg-title>ENUMERATION MEMBERS</pg-title>
             <subtext>
                 <category-title><ref>HdrMapping.<sb>AUTO</sb></ref></category-title>
+                <config id="HDR_MAPPING_AUTO_DESC"/>
                 <category-title><ref>HdrMapping.<sb>CPU</sb></ref></category-title>
+                <config id="HDR_MAPPING_CPU_DESC"/>
                 <category-title><ref>HdrMapping.<sb>OFF</sb></ref></category-title>
+                <config id="HDR_MAPPING_OFF_DESC"/>
             </subtext>
         </subtext>
     </lang-block>
@@ -64,8 +77,11 @@
             <pg-title>ENUMERATION MEMBERS</pg-title>
             <subtext>
                 <category-title><ref>HdrMapping::<sb>Auto</sb></ref></category-title>
+                <config id="HDR_MAPPING_AUTO_DESC"/>
                 <category-title><ref>HdrMapping::<sb>Cpu</sb></ref></category-title>
+                <config id="HDR_MAPPING_CPU_DESC"/>
                 <category-title><ref>HdrMapping::<sb>Off</sb></ref></category-title>
+                <config id="HDR_MAPPING_OFF_DESC"/>
             </subtext>
         </subtext>
     </lang-block>

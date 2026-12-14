@@ -1,6 +1,7 @@
 <!-- @generated from schema.ntl / DO NOT EDIT -->
 <page>
     <h1>Get GPUs</h1>
+    <config id="GET_GPUS_DESC"/>
     <h3>Example</h3>
     <multisyntax id="languages">
         <tabs>
@@ -40,6 +41,7 @@ NTgCalls::get_gpus().await?;</syntax-highlight>
             <shi>async</shi> <ref src="method">NTgCalls.<sb>get_gpus</sb></ref>() <shi>-&gt; list[ntgcalls.GpuInfo]</shi>
         </category-title>
         <subtext>
+            <config id="GET_GPUS_DESC2"/>
             <br/>
         </subtext>
     </lang-block>
@@ -48,6 +50,7 @@ NTgCalls::get_gpus().await?;</syntax-highlight>
             <ref><shi language="c">ntg_result</shi> <sb src="method">ntg_get_gpus</sb></ref>()
         </category-title>
         <subtext>
+            <config id="GET_GPUS_DESC2"/>
             <br/>
             <category>
                 <pg-title>PARAMETERS</pg-title>
@@ -63,6 +66,7 @@ NTgCalls::get_gpus().await?;</syntax-highlight>
             <shi>static</shi> <ref src="method">NTgCalls.<sb>getGpus</sb></ref>() <shi>: Promise&lt;GpuInfo[]&gt;</shi>
         </category-title>
         <subtext>
+            <config id="GET_GPUS_DESC2"/>
             <br/>
         </subtext>
     </lang-block>
@@ -71,6 +75,7 @@ NTgCalls::get_gpus().await?;</syntax-highlight>
             <shi>static</shi> <shi>java.util.List&lt;GpuInfo&gt;</shi> <ref src="method">NTgCalls.<sb>getGpus</sb></ref>()
         </category-title>
         <subtext>
+            <config id="GET_GPUS_DESC2"/>
             <br/>
         </subtext>
     </lang-block>
@@ -79,6 +84,7 @@ NTgCalls::get_gpus().await?;</syntax-highlight>
             <shi>pub async fn</shi> <ref src="method">NTgCalls::<sb>get_gpus</sb></ref>() <shi>-&gt; Result&lt;Vec&lt;GpuInfo&gt;&gt;</shi>
         </category-title>
         <subtext>
+            <config id="GET_GPUS_DESC2"/>
             <br/>
         </subtext>
     </lang-block>
