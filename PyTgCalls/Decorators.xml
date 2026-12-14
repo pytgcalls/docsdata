@@ -34,6 +34,7 @@
             <pg-title>PARAMETERS</pg-title>
             <subtext>
                 <category-title><ref>filters</ref>: Optional[<docs-ref link="/PyTgCalls/Filters">Filters</docs-ref>]</category-title>
+                <subtext><text>Filters an update has to pass to reach the handler; None passes every update.</text></subtext>
             </subtext>
             <h3>Example</h3>
             <syntax-highlight mark="5-6">

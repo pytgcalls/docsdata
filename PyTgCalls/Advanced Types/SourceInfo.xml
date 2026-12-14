@@ -12,6 +12,7 @@
             <category-title><ref><sb>endpoint</sb></ref> <shi>-> str</shi></category-title>
             <subtext><text>Endpoint of the source.</text></subtext>
             <category-title><ref><sb>sources</sb></ref> <shi>-> list[</shi><docs-ref link="/NTgCalls/Available Types/SsrcGroup">ntgcalls.SsrcGroup</docs-ref><shi>]</shi></category-title>
+            <subtext><text>SSRC groups the source sends, each with its semantics, like SIM for simulcast layers or FID for retransmissions.</text></subtext>
         </subtext>
     </subtext>
 </page>
