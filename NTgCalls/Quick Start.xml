@@ -18,7 +18,6 @@
     <github-ref user="foobar26" reponame="tg2sip"/>
     <github-ref user="TheTeamVivek" reponame="YukkiMusic"/>
     <github-ref user="superblesk" reponame="Telegram-Y"/>
-    <github-ref user="kotakbiasa" reponame="tgcalls-js"/>
     <github-ref user="pytgcalls" reponame="pyrotoscope"/>
     <h2>Community and Official Libraries</h2>
     <text>
@@ -30,6 +29,7 @@
     <github-ref user="pytgcalls" reponame="pytgcalls"/>
     <github-ref user="TakNone" reponame="phptgcalls"/>
     <github-ref user="ankit-chaubey" reponame="tgcalls"/>
+    <github-ref user="kotakbiasa" reponame="tgcalls-js"/>
     <h2>Enjoy the API</h2>
     <text>
         What we've just seen are simplified ports of NTgCalls. However, now let's delve deeper!
