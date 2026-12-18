@@ -16,6 +16,10 @@
     <br/>
     <github-ref user="AshokShau" reponame="TgMusicBot"/>
     <github-ref user="foobar26" reponame="tg2sip"/>
+    <github-ref user="TheTeamVivek" reponame="YukkiMusic"/>
+    <github-ref user="superblesk" reponame="Telegram-Y"/>
+    <github-ref user="kotakbiasa" reponame="tgcalls-js"/>
+    <github-ref user="pytgcalls" reponame="pyrotoscope"/>
     <h2>Community and Official Libraries</h2>
     <text>
         In the following section, we present a comprehensive catalog of libraries,
@@ -25,8 +29,7 @@
     <br/>
     <github-ref user="pytgcalls" reponame="pytgcalls"/>
     <github-ref user="TakNone" reponame="phptgcalls"/>
-    <github-ref user="roj1512" reponame="ntgcalls_deno"/>
-    <github-ref user="YouKnow-sys" reponame="ntgcalls-rs"/>
+    <github-ref user="ankit-chaubey" reponame="tgcalls"/>
     <h2>Enjoy the API</h2>
     <text>
         What we've just seen are simplified ports of NTgCalls. However, now let's delve deeper!
