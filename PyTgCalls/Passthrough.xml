@@ -5,9 +5,9 @@
     </text>
     <alert type="note" title="Sent as it is">
         <list>
-            <item>Opus audio, from Ogg, WebM, MKA or YouTube</item>
-            <item>H264 Baseline, Main or High without B-frames, VP8 or AV1, at the size of the call</item>
-            <item>VP9 and 8-bit H265 without B-frames, in private calls</item>
+            <item>Opus audio, stereo or mono, from Ogg, WebM, MKA or YouTube</item>
+            <item>H264 Baseline, Main or High without B-frames, VP8 or 8-bit VP9, at the size of the call</item>
+            <item>AV1 and 8-bit H265 without B-frames, in private calls</item>
             <item>Recording one participant to <code>.ogg</code>, <code>.mkv</code> or <code>.webm</code></item>
         </list>
     </alert>
@@ -15,13 +15,17 @@
         <list>
             <item>MP3, AAC, FLAC, Vorbis and WAV audio</item>
             <item>H264 with B-frames, like most phone videos and downloads, and 10-bit, 4:2:2, 4:4:4 or interlaced H264, which many phones can&apos;t decode</item>
-            <item>VP9 and H265 in group calls, and H265 with B-frames or in 10-bit</item>
+            <item>10-bit and 4:4:4 VP9, like HDR videos</item>
+            <item>AV1 and H265 in group calls, and H265 with B-frames or in 10-bit</item>
             <item>A video size different from the call, or above the size and frame rate of your <docs-ref link="/PyTgCalls/Stream Descriptors/VideoParameters">VideoParameters</docs-ref></item>
             <item>Recording several participants, or to <code>.mp4</code>, <code>.m4a</code>, <code>.wav</code> or <code>.flac</code></item>
         </list>
     </alert>
     <text>
         Re-encoding is automatic, so everything still plays. The video is decoded and encoded on the GPU when it supports the codec, and on the CPU otherwise.
+    </text>
+    <text>
+        For YouTube links, Py-TgCalls picks Opus audio, and SDR video within the frame rate of your <docs-ref link="/PyTgCalls/Stream Descriptors/VideoParameters">VideoParameters</docs-ref>, whenever they are available at the requested resolution.
     </text>
     <separator/>
     <h2>Make a file passthrough-ready</h2>
@@ -41,7 +45,7 @@
         <item><b>Adaptive:</b> on an unstable connection, let NTgCalls encode the audio. It lowers the bitrate when the bandwidth drops and adds error correction when packets get lost.</item>
     </list>
     <text>
-        To always re-encode an Opus source, set a <code>bitrate</code> in <docs-ref link="/PyTgCalls/Stream Descriptors/AudioParameters">AudioParameters</docs-ref> lower than the one of the file. Passthrough also switches to re-encoding on its own when the channels don&apos;t match.
+        To always re-encode an Opus source, set a <code>bitrate</code> in <docs-ref link="/PyTgCalls/Stream Descriptors/AudioParameters">AudioParameters</docs-ref> lower than the one of the file. Stereo files are also re-encoded when the call is mono, with <code>channels=1</code> or the <code>MEDIUM</code>, <code>LOW</code> and <code>VOICE</code> presets of <docs-ref link="/PyTgCalls/Available Enums/AudioQuality">AudioQuality</docs-ref>, because the two channels have to be merged.
     </text>
     <separator/>
     <h2>Check it</h2>
